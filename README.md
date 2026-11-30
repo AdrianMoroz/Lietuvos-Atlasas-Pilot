@@ -1,8 +1,8 @@
 # Lietuvos atlasas
 
-A clickable Lithuanian nature atlas pilot for a project discussion. Visitors can read about the Baltic Sea, Lithuanian coastal waters, and Curonian Lagoon, then explore a schematic monitoring station and export its sample data.
+An interactive Lithuanian nature atlas with real chlorophyll-a observations from the Baltic Sea and Curonian Lagoon. The monitoring explorer opens the AAA snapshot, with geographic station selection, shareable filters, sample provenance and filtered exports. The original salinity and temperature demonstration remains at `stebesena.html?demo=1` and at its existing station links.
 
-The station positions and readings are illustrative. The source links identify candidate datasets for a real pilot. The API page describes a proposed interface and offers working file downloads.
+[Reproduce the EDITO pilot calculation](analysis/README.md) for a container command, the frozen inputs, expected LTK10 result and presentation walkthrough. Run `npm run build`, `npx playwright install chromium` and `npm test` to test the production website.
 
 ## Run locally
 

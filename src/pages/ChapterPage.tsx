@@ -57,6 +57,14 @@ export function ChapterPage({ place }: { place: Place }) {
         </div>
       </section>
 
+      <section className="pilot-section pilot-section--mint"><div className="wrap">
+        <p className="label">AAA · Vandens mėginiai</p><h2 className="pilot-subtitle">Chlorofilas a šioje vietovėje</h2>
+        <p>Peržiūrėkite mėginių datas, koncentracijas, sluoksnius ir tyrimo metodus.</p>
+        <ArrowLink href={pages.monitoring + '?station=' + ({lagoon: 'LTK10', coast: 'LT7', balticSea: 'LT46'}[page])}>
+          Atverti vietovės matavimus
+        </ArrowLink>
+      </div></section>
+
       <section className="observations" id={sections.monitoring} tabIndex={-1} aria-labelledby="observations-title">
         <div className="wrap">
           <SectionHeading

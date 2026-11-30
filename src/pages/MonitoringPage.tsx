@@ -1,3 +1,4 @@
+import { RealMonitoringPage } from './RealMonitoringPage';
 import { useState } from 'react';
 import { ArrowLink } from '../components/ArrowLink';
 import { MonitoringMap } from '../components/MonitoringMap';
@@ -54,6 +55,12 @@ function ObservationTable({ observations, station, comparison, unit }: {
 }
 
 export function MonitoringPage() {
+  const query = new URLSearchParams(window.location.search);
+  const demo = query.get('demo') === '1' || ['stotis', 'rodiklis', 'laikotarpis', 'palyginti'].some(key => query.has(key));
+  return demo ? <DemoMonitoringPage/> : <RealMonitoringPage/>;
+}
+
+function DemoMonitoringPage() {
   const [selection, setSelection] = useState(() => readMonitoringSelection(window.location.search));
   const { station, indicator, period } = selection;
   const { label, unit, scale } = indicators[indicator];
@@ -90,7 +97,7 @@ export function MonitoringPage() {
         title="Stebėsena"
         description="Pasirinkite stotį žemėlapyje arba sąraše. Keiskite rodiklį, laikotarpį ir palyginkite dvi vietas."
       >
-        <p className="demo-note">Vietos scheminės. Visos reikšmės išgalvotos.</p>
+        <p className="demo-note">Vietos scheminės. Visos reikšmės išgalvotos. <a href={pages.monitoring}>Atverti AAA chlorofilo a matavimus</a></p>
       </PilotIntro>
       <section className="pilot-section" aria-labelledby="selection-title">
         <div className="wrap">

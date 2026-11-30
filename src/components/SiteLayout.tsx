@@ -140,7 +140,7 @@ export function SiteLayout({ page, children }: { page: Page; children: ReactNode
             <a href={pages.about}>Apie pilotą</a>
             <a href={pages.designGuide}>Dizaino kalba</a>
           </nav>
-          <span className="label">Koncepcinis maketas</span>
+          <span className="label">Stebėsenos pilotas</span>
         </div>
       </footer>
     </>

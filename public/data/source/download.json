@@ -1,0 +1,16 @@
+{
+  "source_url": "https://get.data.gov.lt/datasets/gov/aaa/juros_mariu_monitoringas/ChlorofilasA/:format/csv",
+  "imported_at_utc": "2026-11-26T05:11:43+00:00",
+  "http_last_modified": "Wed, 31 Dec 2025 23:52:11 GMT",
+  "http_etag": "6486a636-59f4-46e1-bd34-7228f867eb79",
+  "source_csv_sha256": "9aded0b7ff5f93eef14dfe96b041554ab5cd44273eaf11dcea70d51ead8a9266",
+  "source_expected_rows": 2441,
+  "catalog_url": "https://data.gov.lt/datasets/1790/?resource_version=1235",
+  "schema_url": "https://data.gov.lt/datasets/1790/versions/1235/models/ChlorofilasA/",
+  "catalog_snapshot_warnings": [],
+  "catalog_dates": {
+    "metadata_updated_at_local_unspecified_timezone": "2026-01-05 10:40",
+    "chlorophyll_distribution_published_on": "2022-10-11",
+    "chlorophyll_distribution_updated_on": "2025-12-31"
+  }
+}

@@ -2,7 +2,7 @@ export const sources = {
   monitoring: {
     name: 'Valstybinio monitoringo duomenys',
     organization: 'Aplinkos apsaugos agentūra · data.gov.lt',
-    description: 'Baltijos jūros ir Kuršių marių hidrologinių, cheminių ir biologinių tyrimų rinkinys. Siūlomas pirmojo duomenų srauto šaltinis.',
+    description: 'Baltijos jūros ir Kuršių marių hidrologinių, cheminių ir biologinių tyrimų rinkinys. Iš šio rinkinio paimti atlaso chlorofilo a matavimai.',
     href: 'https://data.gov.lt/datasets/1790/',
   },
   stations: {

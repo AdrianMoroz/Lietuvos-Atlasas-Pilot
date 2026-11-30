@@ -1,0 +1,8 @@
+**
+!analysis/
+!analysis/prepare_monitoring.py
+!analysis/pilot_config.json
+!public/
+!public/data/
+!public/data/source/
+!public/data/source/**

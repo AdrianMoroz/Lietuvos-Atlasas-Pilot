@@ -1,0 +1,29 @@
+name: Verify atlas
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libproj-dev proj-data
+      - run: python3 -m unittest discover -s analysis -v
+      - run: docker build -t atlas-analysis .
+      - name: Reproduce published web data without network access
+        run: |
+          mkdir -p analysis-output
+          docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/analysis-output:/out" atlas-analysis
+          diff -qr public/data/monitoring analysis-output/run/web
