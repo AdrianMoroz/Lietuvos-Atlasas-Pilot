@@ -13,7 +13,7 @@ export function HomePage() {
     <SiteLayout page="home">
       <section className="atlas-hero" aria-labelledby="atlas-title">
         <div className="atlas-hero__layout wrap">
-          <p className="atlas-hero__kicker label">Skaitmeninis gamtos atlasas · koncepcinis maketas</p>
+          <p className="atlas-hero__kicker label">Skaitmeninis gamtos atlasas · stebėsenos pilotas</p>
           <h1 className="atlas-hero__title display-heading" id="atlas-title">
             <span>Lietuvos</span>{' '}
             <span>atlasas</span>
@@ -30,6 +30,7 @@ export function HomePage() {
               <ArrowLink href={'#' + sections.catalogue} direction="down" appearance="outlined">
                 Tyrinėti vietoves
               </ArrowLink>
+              <ArrowLink href={pages.monitoring}>Tyrinėti chlorofilo a matavimus</ArrowLink>
               <ArrowLink href={pages.about + '#perziura'}>Trumpa peržiūra</ArrowLink>
             </div>
           </div>
@@ -52,8 +53,7 @@ export function HomePage() {
           <div>
             <h2 className="display-heading" id="data-title">Vanduo<br /> skaičiais</h2>
             <p className="data-band__description">
-              Pasirinkite vietą, palyginkite dviejų stočių rodiklius ir atsisiųskite pasirinktus
-              duomenis. Šiame makete reikšmės išgalvotos.
+              Pasirinkite stebėsenos stotį, atverkite tikrus chlorofilo a mėginius ir palyginkite Kuršių marių vasaras. Atrinktus matavimus galite atsisiųsti.
             </p>
           </div>
           <LinkIndex links={dataNavigation} />

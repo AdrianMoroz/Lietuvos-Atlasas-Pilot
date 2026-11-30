@@ -8,6 +8,12 @@ import { pages } from '../navigation';
 
 const walkthrough = [
   {
+    title: 'Tyrinėkite AAA matavimus',
+    description: 'Pasirinkite LTK10, patikrinkite 2021 m. vasaros mėginius ir palyginkite jų mėnesių vidurkius su 2016–2020 m. atskaita.',
+    action: '2021 m. vasaros mėginiai',
+    href: pages.monitoring + '?station=LTK10&metai=2021&sezonas=vasara',
+  },
+  {
     title: 'Pradėkite nuo pasakojimo',
     description: 'Atsiverskite Baltijos jūros skyrių ir susiekite pasakojimą apie sūroką vandenį su druskingumo grafiku.',
     action: 'Baltijos jūros skyrius',
@@ -38,11 +44,11 @@ export function AboutPage() {
     <SiteLayout page="about">
       <PilotIntro
         title="Apie pilotą"
-        description="Lietuvos atlasas – aptarimui skirtas maketas. Jis parodo, kaip nuo pajūrio gamtos pasakojimo pereiti prie vietovės matavimų, jų paaiškinimo ir atvirų duomenų."
+        description="Lietuvos atlasas jungia gamtos pasakojimus su AAA matavimais. Jis parodo, kaip nuo pajūrio gamtos pasakojimo pereiti prie vietovės matavimų, jų paaiškinimo ir atvirų duomenų."
       >
         <div className="button-row">
           <ArrowLink href="#perziura" direction="down" appearance="outlined">Peržiūra per 2 minutes</ArrowLink>
-          <ArrowLink href="#mvp" direction="down">Siūloma MVP apimtis</ArrowLink>
+          <ArrowLink href="#mvp" direction="down">Piloto apimtis</ArrowLink>
         </div>
       </PilotIntro>
 
@@ -63,10 +69,10 @@ export function AboutPage() {
 
       <section className="pilot-section pilot-section--lilac" id="mvp" tabIndex={-1} aria-labelledby="mvp-title">
         <div className="wrap">
-          <SectionHeading id="mvp-title">Siūlomas MVP</SectionHeading>
+          <SectionHeading id="mvp-title">Piloto apimtis</SectionHeading>
           <div className="pilot-columns">
             <div>
-              <h3 className="pilot-subtitle">Ką rodo maketas</h3>
+              <h3 className="pilot-subtitle">Demonstracinė dalis</h3>
               <ul>
                 <li>Trys vietovių skyriai su iliustracijomis ir nuorodomis į stebėseną.</li>
                 <li>Scheminis žemėlapis, dviejų stočių palyginimas, lentelė ir eksportas.</li>
@@ -76,9 +82,9 @@ export function AboutPage() {
             <div>
               <h3 className="pilot-subtitle">Pirma versija su tikrais duomenimis</h3>
               <ol>
-                <li>Pasirinkti vieną AAA duomenų rinkinį, stotį ir rodiklį, pavyzdžiui, druskingumą.</li>
-                <li>Patikrinti duomenų aprėptį, vienetus, gylį, trūkstamas reikšmes ir atnaujinimo tvarką.</li>
-                <li>Susieti pasakojimą, vietą, grafiką ir eksportą su tuo pačiu tikru rinkiniu. Prie reikšmių rodyti jų šaltinį.</li>
+                <li>AAA chlorofilo a mėginiai visose rinkinio stotyse.</li>
+                <li>LTK10 vasarų palyginimas pagal sluoksnį, gylį, mėnesių aprėptį ir tyrimo metodą.</li>
+                <li>Pakartojamas skaičiavimas konteineryje ir atsekami šaltinio įrašai.</li>
               </ol>
             </div>
           </div>
@@ -125,7 +131,7 @@ export function AboutPage() {
           <SectionHeading id="meeting-title">Ką aptarti</SectionHeading>
           <ul className="pilot-list">
             <li>Kam skirta pirmoji versija ir kokį konkretų klausimą ji turi padėti atsakyti?</li>
-            <li>Kurią vietovę, stotį ir rodiklį renkamės pirmajam tikrų duomenų pavyzdžiui?</li>
+            <li>Kurią kitą vietovę ar rodiklį reikėtų įtraukti po chlorofilo a piloto?</li>
             <li>Kas patikrins matavimų interpretaciją ir prižiūrės duomenų atnaujinimą?</li>
           </ul>
         </div>

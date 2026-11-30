@@ -1,0 +1,12 @@
+{
+  "station_id": "LTK10",
+  "horizon": "Paviršinis sluoksnis",
+  "depth_start_m": 0.5,
+  "depth_end_m": 0.0,
+  "reference_method_id": "helcom_1988_spectrometric",
+  "reference_start_year": 2016,
+  "reference_end_year": 2020,
+  "target_year": 2021,
+  "season_months": [6, 7, 8],
+  "expert_reviewed": false
+}
